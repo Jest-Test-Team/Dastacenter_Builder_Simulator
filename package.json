@@ -8,7 +8,8 @@
   },
   "overrides": {
     "rxjs": "7.8.2",
-    "protobufjs": "^7.6.5"
+    "protobufjs": "^7.6.5",
+    "cross-spawn": "^7.1.0"
   },
   "scripts": {
     "dev": "next dev",
